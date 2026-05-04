@@ -1,0 +1,4 @@
+interface:
+  display_name: "MiniMax Image"
+  short_description: "Generate or transform images with MiniMax."
+  default_prompt: "Use MiniMax to generate an image from this prompt:"
