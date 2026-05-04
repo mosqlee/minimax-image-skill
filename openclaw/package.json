@@ -1,0 +1,9 @@
+{
+  "name": "minimax-image",
+  "version": "1.0.0",
+  "type": "skill",
+  "description": "Use MiniMax image generation API for text-to-image and image-to-image workflows",
+  "keywords": ["image-generation", "minimax", "text-to-image", "image-to-image", "ai-art"],
+  "license": "MIT",
+  "author": "mosqlee"
+}
